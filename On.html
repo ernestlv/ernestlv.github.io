@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Remember Common Time Complexities</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 750px;
+      margin: 40px auto;
+      padding: 20px;
+      background: #f4f7fb;
+      color: #243047;
+    }
+
+    h1 {
+      text-align: center;
+      color: #1e3a5f;
+      font-size: 26px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px #00000012;
+    }
+
+    th, td {
+      padding: 16px;
+      text-align: left;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    th {
+      background: #1e3a5f;
+      color: white;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:hover {
+      background: #eef5ff;
+    }
+
+    td:first-child {
+      font-weight: bold;
+      color: #2563eb;
+      white-space: nowrap;
+    }
+
+    .note {
+      margin-top: 20px;
+      padding: 15px;
+      background: #e0f2fe;
+      border-left: 4px solid #0284c7;
+      border-radius: 5px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>How to Remember Common Time Complexities</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Complexity</th>
+        <th>Typical Example</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>O(1)</td>
+        <td>Access an array element by index</td>
+      </tr>
+      <tr>
+        <td>O(log n)</td>
+        <td>Search a balanced Binary Search Tree</td>
+      </tr>
+      <tr>
+        <td>O(n)</td>
+        <td>Traverse every node in a tree</td>
+      </tr>
+      <tr>
+        <td>O(n log n)</td>
+        <td>Sort an array using Merge Sort</td>
+      </tr>
+      <tr>
+        <td>O(n²)</td>
+        <td>Bubble Sort in the worst case</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="note">
+    <strong>Memory tip:</strong><br>
+    O(1) = Constant<br>
+    O(log n) = Divide the search space<br>
+    O(n) = Visit every element<br>
+    O(n log n) = Efficient sorting<br>
+    O(n²) = Compare many pairs
+  </div>
+
+</body>
+</html>
