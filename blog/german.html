@@ -26,6 +26,18 @@
 		.g-section table th {
 			width: 20rem;
 		}
+		@media (max-width: 30em) { /* mobile portrait */
+			.g-section {
+				flex-direction: column;
+			}
+			.g-section div {
+				flex-grow: unset;
+				width: auto;
+			}
+			.g-section table th {
+				width: auto;
+			}
+		}
 	</style>
 </head>
 <body>
