@@ -15,11 +15,17 @@
 		.g-section {
 			display: flex;
 		}
-		.g-section > h2 {
-			font-size: 2.5rem;
-		}
-		.g-section div {
+		.g-section div.left {
+			width: 1rem;
 			flex-grow: 1;
+		}
+		.g-section div.right {
+			width: 1rem;
+			flex-grow: 2;
+		}
+		.g-section > h2 {
+			font-size: 2rem;
+		}
 	</style>
 </head>
 <body>
@@ -33,14 +39,14 @@
 	<main class="content">
 		<div class="wrapper">
 			<div class="g-section">
-				<div>Begrüßungen und Vorstellungen</div>
-				<div>Begrüßungen und Vorstellungen</div>
+				<div class="left">Begrüßungen und Vorstellungen</div>
+				<div class="right">Begrüßungen und Vorstellungen</div>
 			</div>
 			<div class="g-section">
-				<div style="width: 40rem">
-					<h2>Begrüßungen und Vorstellungen</h2>
+				<div class="left">
+					<h2 class="title">Begrüßungen und Vorstellungen</h2>
 				</div>
-				<div style="width: 40rem">>
+				<div class="right">
 					<table>
 			          <tr><th>German</th><th>English</th><th>Pronunciation</th></tr>
 			          <tr><td class="german">Hallo!</td><td>Hello!</td><td>HAH-loh</td></tr>
